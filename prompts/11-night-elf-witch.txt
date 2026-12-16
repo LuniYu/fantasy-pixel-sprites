@@ -1,0 +1,5 @@
+Use case: style-transfer. Asset: one original playable single-frame pixel-art sprite on a square transparent PNG.
+把附图左侧悬浮法师改绘成一位暗夜精灵女巫，保持原图的朝右悬浮姿势、简洁像素密度和小人比例，移除右侧剑士、原来的书、火焰装饰、灰底和大片上部留白。只保留一个完整角色和一个水晶球，居中呈现。
+为横版奇幻 RPG 绘制一个完整的单帧像素角色。暗夜精灵女巫，银白色长发、明显后伸的尖耳、冷淡的灰紫肤色，略露一只明亮淡紫眼，身穿黑紫色长袍，戴一顶向后软折的深紫宽檐尖帽，帽带上有一枚小巧的淡金月牙扣。长银发分成两三片大色块，向画面左后方飘起，与深色披风清楚分层。披风下摆轻扬，细短的两脚自然下垂，脚尖微错开，平静悬浮待机。平视四分之三侧身，脸、视线和前手都明确朝画面右方。画面右前方伸出的掌心上方有且仅有一颗悬空的圆形蓝紫水晶球，直径约 8–9 个逻辑像素，球体与手之间留 2 个透明像素，球内有一小块冰蓝和白色切面高光。没有底座，没有粒子。
+严格参照示例的低分辨率手绘方式。64×64 逻辑像素的方形透明画布，单人外轮廓约 46–48 格高，约 3.2 头身。放大看每一格都是大而清晰的纯色方块，像一张 64×64 原生小图经 nearest-neighbor 整数放大。用大色块概括主体，重要部件间保留空隙，远侧形体用较暗的色块区分。每种材质用 2–3 档明暗画成连片色块。仅在背光侧、下缘和遮挡交界用深色局部收边，受光边直接用本色。主色占大面积，辅色分层，一两格的高光强调焦点。完整展示帽尖、发梢、靴子和球体，四周留出均衡的透明边距。
+True transparent background, a single full body character, flat broad shapes, very few details, very chunky square pixels. No smooth gradients, no anti-alias, no hair strands, no thick black outline, no glow halo, no scenery, no checkerboard or visible grid, no ground or shadow, no text, no frame, no other objects or characters.
