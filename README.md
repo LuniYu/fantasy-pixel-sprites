@@ -1,4 +1,4 @@
-# 浮空旅团 · Fantasy Pixel Sprites
+# Fantasy Pixel Sprites
 
 15 个朝右悬浮待机的奇幻 RPG 角色。每个角色都有 **64×64 透明 PNG**、8 倍预览、生成原图和绘图提示词。想给旅团增加新成员，可以用随包提供的离线提示词生成器。
 
