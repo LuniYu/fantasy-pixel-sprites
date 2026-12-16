@@ -1,0 +1,36 @@
+GIMP Palette
+Name: RPG Sprite Study 32
+Columns: 4
+# Sampled and consolidated from the supplied screenshot
+ 33  33  52  Robe deepest
+ 48  48  80  Robe shadow
+ 62  70 115  Robe mid
+ 80  89 134  Robe light
+157  67  10  Hair deep copper
+183  82  17  Hair copper
+253 137  50  Hair amber
+255 125  17  Trim orange
+153  42  27  Ember
+255  97  83  Coral
+255 205  66  Fire gold
+255 224 178  Charm ivory
+ 69  45  57  Belt plum
+125  73 139  Ribbon shadow
+199 121 224  Ribbon orchid
+168 162 218  Blade lavender
+177 105  74  Skin deep
+206 166 121  Skin shadow
+240 200 158  Skin middle
+255 226 192  Skin light
+ 50  32  14  Hair umber
+ 69  45  25  Hair brown
+ 87  44  35  Leather deep
+104  60  50  Leather warm
+ 37  41  47  Shield charcoal
+ 64  73  77  Shield rim
+118 100  89  Cowl taupe
+210 217 252  Glint ice
+140 138 133  Armor shadow
+175 173 168  Armor warm grey
+224 222 219  Armor pearl
+253 251 251  Glint white

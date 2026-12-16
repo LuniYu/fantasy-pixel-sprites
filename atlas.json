@@ -1,0 +1,403 @@
+{
+  "frames": {
+    "01-fox-courier": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "赤尾邮差",
+      "filename": "sprites/01-fox-courier.png",
+      "preview": "previews/01-fox-courier.png",
+      "source": "sources/01-fox-courier.png",
+      "prompt": "prompts/01-fox-courier.txt",
+      "reference": "previews/15-goblin.png"
+    },
+    "02-grove-keeper": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "森铃祭司",
+      "filename": "sprites/02-grove-keeper.png",
+      "preview": "previews/02-grove-keeper.png",
+      "source": "sources/02-grove-keeper.png",
+      "prompt": "prompts/02-grove-keeper.txt",
+      "reference": "previews/12-pegasus-archer.png"
+    },
+    "03-wisp-warden": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "蓝焰灯灵",
+      "filename": "sprites/03-wisp-warden.png",
+      "preview": "previews/03-wisp-warden.png",
+      "source": "sources/03-wisp-warden.png",
+      "prompt": "prompts/03-wisp-warden.txt",
+      "reference": "previews/11-night-elf-witch.png"
+    },
+    "04-clockwork-guard": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "黄铜守卫",
+      "filename": "sprites/04-clockwork-guard.png",
+      "preview": "previews/04-clockwork-guard.png",
+      "source": "sources/04-clockwork-guard.png",
+      "prompt": "prompts/04-clockwork-guard.txt",
+      "reference": "previews/15-goblin.png"
+    },
+    "05-crystal-cat": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "紫晶翼猫",
+      "filename": "sprites/05-crystal-cat.png",
+      "preview": "previews/05-crystal-cat.png",
+      "source": "sources/05-crystal-cat.png",
+      "prompt": "prompts/05-crystal-cat.txt",
+      "reference": "previews/15-goblin.png"
+    },
+    "06-cloud-pilot": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "云鲸领航员",
+      "filename": "sprites/06-cloud-pilot.png",
+      "preview": "previews/06-cloud-pilot.png",
+      "source": "sources/06-cloud-pilot.png",
+      "prompt": "prompts/06-cloud-pilot.txt",
+      "reference": "previews/14-dragon-knight.png"
+    },
+    "07-mushroom-scout": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "赤伞菇童",
+      "filename": "sprites/07-mushroom-scout.png",
+      "preview": "previews/07-mushroom-scout.png",
+      "source": "sources/07-mushroom-scout.png",
+      "prompt": "prompts/07-mushroom-scout.txt",
+      "reference": "previews/15-goblin.png"
+    },
+    "08-tide-singer": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "潮汐歌姬",
+      "filename": "sprites/08-tide-singer.png",
+      "preview": "previews/08-tide-singer.png",
+      "source": "sources/08-tide-singer.png",
+      "prompt": "prompts/08-tide-singer.txt",
+      "reference": "previews/11-night-elf-witch.png"
+    },
+    "09-frost-griffin": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "霜羽狮鹫",
+      "filename": "sprites/09-frost-griffin.png",
+      "preview": "previews/09-frost-griffin.png",
+      "source": "sources/09-frost-griffin.png",
+      "prompt": "prompts/09-frost-griffin.txt",
+      "reference": "previews/14-dragon-knight.png"
+    },
+    "10-blossom-fairy": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "樱瓣花精",
+      "filename": "sprites/10-blossom-fairy.png",
+      "preview": "previews/10-blossom-fairy.png",
+      "source": "sources/10-blossom-fairy.png",
+      "prompt": "prompts/10-blossom-fairy.txt",
+      "reference": "previews/12-pegasus-archer.png"
+    },
+    "11-night-elf-witch": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "暗夜精灵女巫",
+      "filename": "sprites/11-night-elf-witch.png",
+      "preview": "previews/11-night-elf-witch.png",
+      "source": "sources/11-night-elf-witch.png",
+      "prompt": "prompts/11-night-elf-witch.txt",
+      "reference": null
+    },
+    "12-pegasus-archer": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "天马射手",
+      "filename": "sprites/12-pegasus-archer.png",
+      "preview": "previews/12-pegasus-archer.png",
+      "source": "sources/12-pegasus-archer.png",
+      "prompt": "prompts/12-pegasus-archer.txt",
+      "reference": "previews/11-night-elf-witch.png"
+    },
+    "13-boar-knight": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "野猪骑士",
+      "filename": "sprites/13-boar-knight.png",
+      "preview": "previews/13-boar-knight.png",
+      "source": "sources/13-boar-knight.png",
+      "prompt": "prompts/13-boar-knight.txt",
+      "reference": "previews/12-pegasus-archer.png"
+    },
+    "14-dragon-knight": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "龙骑士",
+      "filename": "sprites/14-dragon-knight.png",
+      "preview": "previews/14-dragon-knight.png",
+      "source": "sources/14-dragon-knight.png",
+      "prompt": "prompts/14-dragon-knight.txt",
+      "reference": "previews/13-boar-knight.png"
+    },
+    "15-goblin": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "name": "哥布林",
+      "filename": "sprites/15-goblin.png",
+      "preview": "previews/15-goblin.png",
+      "source": "sources/15-goblin.png",
+      "prompt": "prompts/15-goblin.txt",
+      "reference": "previews/12-pegasus-archer.png"
+    }
+  },
+  "meta": {
+    "image": "atlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 320,
+      "h": 192
+    },
+    "scale": "1"
+  }
+}
