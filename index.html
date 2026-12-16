@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>奇幻像素角色 · 提示词生成器</title>
+<title>像素小人提示词生成器 · Fantasy Pixel Sprites</title>
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:light;--paper:#f5f4ef;--ink:#212c35;--muted:#5b6772;--line:#dbe0e0;--plum:#514287;--pale:#f0edfa;--teal:#146758;--focus:#8c72e4}
@@ -28,7 +28,7 @@ label{display:block;font-size:14px}
 button,select,textarea{color:inherit;font:inherit;border:1px solid #cdd4d7;border-radius:9px;background:white}
 select,button{cursor:pointer;min-height:42px;padding:7px 12px}
 select{width:100%;margin-top:6px}
-textarea{display:block;padding:13px;width:100%;resize:vertical;min-height:155px;margin-top:6px}
+textarea{display:block;padding:13px;width:100%;resize:vertical;min-height:144px;margin-top:8px}
 textarea::placeholder{color:#717e87}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 button:hover{background:#f4f6f7}
@@ -37,22 +37,25 @@ button:hover{background:#f4f6f7}
 .tip{margin-top:7px}
 .check{display:flex;gap:8px;align-items:center;cursor:pointer;font-weight:400}
 input{accent-color:var(--teal);width:17px;height:17px;margin:0}
-.examples{border-top:1px solid var(--line);padding-top:16px}
+details{border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;color:var(--plum);font-size:14px;font-weight:600}
+.check input{flex-shrink:0}
+.quick{margin-top:12px}
 .bar{gap:6px;justify-content:flex-start;margin-top:9px}
 .bar button{font-size:13px;border-color:transparent;background:var(--pale);color:var(--plum);min-height:33px;padding:5px 10px}
 .bar button:hover{border-color:var(--plum)}
 .mode{justify-content:flex-start;gap:5px}
 .mode button{border-color:transparent;min-height:36px;font-size:14px;padding:5px 12px}
 .mode [aria-pressed=true]{color:white;background:var(--plum)}
-#result{margin:16px 0 18px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.78;user-select:text}
-.actions{border-top:1px solid var(--line);padding-top:16px;justify-content:flex-end;gap:10px}
+#result{margin:16px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.78;user-select:text}
+.actions{border-bottom:1px solid var(--line);padding:14px 0;justify-content:flex-end;gap:10px}
 .primary{background:var(--teal);color:white;border-color:transparent;font-weight:600}
 .primary:hover{background:#0a5044}
 #status{color:var(--teal);font-size:13px;margin-right:auto}
 #undo{color:var(--plum);background:none;border:0;font-size:13px;min-height:28px;padding:2px}
 footer{margin-top:18px;gap:8px}
 @media(max-width:850px){.grid{grid-template-columns:1fr}main{width:min(94%,690px);padding:20px 0}section{padding:18px}header{margin-bottom:16px}.brand{gap:11px}.star{width:28px;height:28px}.bar button{min-height:39px}}
-@media(max-width:480px){.settings{grid-template-columns:1fr}.actions{justify-content:flex-start}#status{width:100%}.mode button{padding:6px 9px}.star{display:none}textarea{font-size:16px}.panel{gap:15px}}
+@media(max-width:480px){.settings{grid-template-columns:1fr}.actions{justify-content:flex-start}#status:not(:empty){width:100%}#status:empty{display:none}.mode button{padding:6px 9px}.star{display:none}textarea{font-size:16px}.panel{gap:15px}}
 #party{display:grid;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));gap:5px;margin-top:10px}
 #party button{display:grid;justify-items:center;gap:4px;font-size:12px;padding:3px 0 7px;border-color:#e4e6e9;background:#f7f8f9}
 #party button:hover,#party button:focus-visible{background:var(--pale);border-color:var(--plum)}
@@ -63,14 +66,15 @@ footer{margin-top:18px;gap:8px}
 <body>
 <main>
 <header>
-<div class="brand"><span class="star" aria-hidden="true"></span><div><h1>奇幻像素角色</h1><p>输入一个名字或一段设定，即可组合出完整的绘图提示词。</p></div></div>
+<div class="brand"><span class="star" aria-hidden="true"></span><div><h1>像素小人提示词生成器</h1><p>写下你的角色设定，复制完整提示词，再粘贴到 AI 绘图工具中生成图片。</p></div></div>
 <a href="guide.md">查看制作规格 ↗</a>
 </header>
 <div class="grid">
 <section class="panel" aria-label="角色设定">
 <div><div class="between"><h2><label for="subject" style="font-size:inherit">角色设定</label></h2><button type="button" hidden id="undo">恢复上次输入</button></div>
-<textarea rows="5" id="subject" placeholder="例如，一条背着夜市的巨鲸。腹部有四盏金灯，蓝紫色鳍像折扇，缓缓游向左侧。"></textarea>
-<p class="tip">留空可复制通用模板。外形特殊时，写明数量、连接位置和需要留空的部位。</p>
+<p class="tip" id="hint">写下职业、动作和一处醒目的外形特征。留空可复制模板。</p>
+<textarea rows="4" id="subject" aria-describedby="hint" placeholder="例如，戴宽檐黄雨帽的点灯人，披着墨绿短斗篷，朝右伸手提一盏方灯。"></textarea>
+<div class="bar quick" id="people" role="group" aria-label="试填小人设定"></div>
 </div>
 <div>
 <div class="settings">
@@ -79,23 +83,29 @@ footer{margin-top:18px;gap:8px}
 </div>
 <p id="sizing" class="tip"></p>
 </div>
-<label class="check"><input type="checkbox" id="ref" checked>附上参考图的画风提取说明</label>
-<div class="examples">
-<div class="between"><strong>浮空旅团</strong><small>点选角色，套用 64×64 设定</small></div>
-<div id="party"></div></div>
-<div class="examples"><div class="between"><strong>其他体型</strong><small>点击填入设定与规格</small></div>
-<div class="bar" id="examples"></div>
+<div>
+<label class="check"><input type="checkbox" id="ref" aria-describedby="ref-tip">加入画风参考说明</label>
+<p class="tip" id="ref-tip">想让一组小人画风统一，勾选后请在绘图工具中附上参考图。</p>
 </div>
+<details>
+<summary>试试其他体型与画布</summary>
+<div class="bar" id="examples"></div>
+</details>
+<details>
+<summary>查看生成示例 · 64×64</summary>
+<p class="tip">点选图片可载入简版设定，修改后就能设计新角色。</p>
+<div id="party"></div>
+</details>
 </section>
 <section aria-label="提示词预览">
 <div class="between"><div class="mode" aria-label="提示词种类" role="group">
 <button id="pos" aria-pressed="true">完整提示词</button><button id="neg" aria-pressed="false">负面提示词</button></div><small id="count"></small></div>
-<div id="result" role="region" aria-label="可复制的提示词"></div>
 <div class="actions"><span id="status" role="status"></span>
 <button id="save">保存 TXT</button><button id="copy" class="primary">复制完整提示词</button></div>
+<div id="result" role="region" aria-label="可复制的提示词"></div>
 </section>
 </div>
-<footer><span>离线使用，输入只在本页处理。复制后粘贴到绘图工具中，实际尺寸请在出图后核对。</span><a href="prompt.txt">纯文本母提示词 ↗</a></footer>
+<footer><span>离线运行，输入只在本页处理。出图后请核对 PNG 尺寸和透明背景。</span><a href="prompt.txt">纯文本母提示词 ↗</a></footer>
 </main>
 <script>
 'use strict'
@@ -103,7 +113,8 @@ const k={"marker":"【角色设定】","lead":"为横版奇幻 RPG 绘制一个�
 function buildPrompt(k,subject,form=0,size=0,reference=true){
  const [title,canvas,span]=k.sizes[size]
  const anatomy=form===0?k.form:k.forms[form][1]+'只保留设定需要的结构。'
- const dimensions=size===0?k.canvas:'使用 '+canvas+' 像素的透明画布，'+span+'。保持与同系列一致的像素格大小。'
+ const scale=form===1 && size===2?'普通人形站高约 42–48 格':span
+ const dimensions=size===0?k.canvas:'使用 '+canvas+' 像素的透明画布，'+scale+'。保持与同系列一致的像素格大小。'
  return [k.lead+'\n'+(subject.trim()||k.marker),k.first+anatomy,k.pose+k.silhouette,dimensions+k.style,reference?k.ref:'',k.end].filter(Boolean).join('\n\n')
 }
 const el=id=>document.getElementById(id)
@@ -111,9 +122,13 @@ const subject=el('subject'), form=el('form'), size=el('size'), ref=el('ref'), re
 let negative=false,backup=null
 for(const [i,v] of k.forms.entries())form.add(new Option(v[0],String(i)))
 for(const [i,v] of k.sizes.entries())size.add(new Option(v[0]+(i?' · '+v[1]:''),String(i)))
+form.value='1' // 人形与类人
+size.value='2' // 64×64
 function draw(){
  const s=k.sizes[+size.value]
- el('sizing').textContent=s[2]||s[1]+'。手动选尺寸时，记得与描述中的体量匹配。'
+ el('sizing').textContent=form.value==='1' && size.value==='2'
+   ? '常规小人约 3–3.5 头身，站高建议 42–48 格。高帽或长角可选纵向画布。'
+   : s[2]||s[1]+'。手动选尺寸时，记得与描述中的体量匹配。'
  const content=negative?k.negative:buildPrompt(k,subject.value,+form.value,+size.value,ref.checked)
  result.textContent=content
  el('count').textContent=Array.from(content).length+' 字符'
@@ -134,15 +149,24 @@ function fill([text,body,canvas,reference]){
  displayPos()
 }
 el('undo').onclick=()=>{if(backup)fill(backup);backup=null;el('undo').hidden=true}
-for(const [label,description,body,canvas] of k.examples){
- const b=document.createElement('button')
- b.textContent=label
- b.onclick=()=>{
+function tryConcept(description,body,canvas){
  if(!backup)backup=read()
  el('undo').hidden=false
  fill([description,body,canvas,ref.checked])
+ subject.focus()
+}
+const people=[
+ ['试填点灯人','雨巷点灯人。戴宽檐黄雨帽，穿墨绿短斗篷，侧身朝右站立。右手向前提着一盏方灯，灯和斗篷之间留出空隙。灯芯是全身最亮的暖橙色。',1,2],
+ ['试填修钟学徒','修钟学徒。戴圆框护目镜，穿蓝色背带裤，侧身朝右站立。背着一把比脑袋大的黄铜发条钥匙，钥匙柄上的两个圆孔都要透出背景。',1,2],
+ ['试填采药人','山间采药人。背着高出肩膀的藤编背篓，三片大叶子朝左探出。穿赭色外衣，朝右微微俯身，低头端详手心的一朵小白花。',1,2]
+]
+for(const [id,items] of [['people',people],['examples',k.examples]]){
+ for(const [label,description,body,canvas] of items){
+   const b=document.createElement('button')
+   b.textContent=label
+   b.onclick=()=>tryConcept(description,body,canvas)
+   el(id).append(b)
  }
- el('examples').append(b)
 }
 const party=[
  [
@@ -242,12 +266,7 @@ for (const [i,[name,description,body,canvas]] of party.entries()) {
  thumb.setAttribute('aria-hidden','true')
  thumb.style.backgroundPosition=(-64*(i%5))+'px '+(-64*Math.floor(i/5))+'px'
  b.append(thumb,name)
- b.onclick=()=>{
-   if(!backup)backup=read()
-   el('undo').hidden=false
-   fill([description,body,canvas,ref.checked])
-   subject.focus()
- }
+ b.onclick=()=>tryConcept(description,body,canvas)
  el('party').append(b)
 }
 function edit(){backup=null;el('undo').hidden=true;displayPos()}
